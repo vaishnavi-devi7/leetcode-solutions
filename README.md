@@ -67,6 +67,7 @@ Personal repository of LeetCode problems and optimal solutions, focusing on core
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/vaishnavi-devi7/leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/vaishnavi-devi7/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/vaishnavi-devi7/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/vaishnavi-devi7/leetcode-solutions/tree/master/0202-happy-number) |
